@@ -27,3 +27,4 @@ python-dotenv
 Flask
 reportlab
 gunicorn
+psycopg2-binary
